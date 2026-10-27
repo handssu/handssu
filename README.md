@@ -29,12 +29,6 @@
 
 ---
 
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=handssu)
-
----
-
 ## 📫 Contact
 
 📧 Email: 20240951@sungshin.ac.kr
