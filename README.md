@@ -3,9 +3,9 @@
 ## 🎓 About Me
 
 - 🏫 Sungshin Women's University / Department of Convergence Security Engineering
-- 💻 [개발 또는 관심 분야]
-- 🔐 [관심 분야]
-- 🚀 Currently Learning [공부 중인 기술]
+- 💻 System Security
+- 🔐 System Security, Cloud Security
+- 🚀 Currently Learning Linux
 
 ## 🎯 My Goal
 
