@@ -50,7 +50,10 @@ NSSEC Lab 학부연구생 (2025.12–현재)
 | 2025 KoS CTF (웹 부문 팀장) | dinorunner, 산중호걸(?) | Express, Flask, Docker Compose |
 | 2025 융보공 CTF | 안놔의 일상 | Flask, SQLite |
 
-KoS와 SEGment의 네 문제는 GPT를 활용해 직접 기획·개발하고, Docker 환경 구성부터 드림핵 업로드 및 버그 수정까지 수행했습니다. 출제 소스는 비공개로 보관합니다.
+모든 문제를 직접 기획·개발하고, Docker 환경 구성부터 드림핵 업로드 및 버그 수정까지 수행했습니다.
+KoS CTF와 SEGment CTF에서 출제한 문제 중 두 문제는 Dreamhack에서 공개되어 있으며, 아래 링크를 통해 확인하실 수 있습니다.
+- KoS CTF — [산중호걸(?)](https://dreamhack.io/wargame/challenges/2409?utm_source=chatgpt.com)
+- SEGment CTF — [Back-Office](https://dreamhack.io/wargame/challenges/3256?utm_source=chatgpt.com)
 
 ## 학술 발표
 
