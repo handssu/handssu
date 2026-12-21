@@ -1,96 +1,91 @@
-# 👋 Hello, I'm handssu!
+# 손수경 · Son Sugyeong
 
-## 🎓 About Me
+**시스템·클라우드 보안 엔지니어를 목표로 공부하고 있습니다.**
 
-- 🏫 Sungshin Women's University / Department of Convergence Security Engineering
-- 💻 System Security
-- 🔐 System Security, Cloud Security
-- 🚀 Currently Learning Linux
+성신여자대학교 융합보안공학과 재학  
+NSSEC Lab 학부연구생 (2025.12–현재)
 
-## 🎯 My Goal
+시스템의 동작 구조를 이해하고, 실제 환경에서 보안 도구의 판단과 설정을 검증하는 데 관심이 있습니다.
 
-> I want to live while protecting people’s information.
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-README%3A%20handssu-244A76?style=for-the-badge&logo=githubpages&logoColor=white)](https://handssu.github.io/)
 
----
-## 🦖 Main Projects
+[개인 포트폴리오 사이트에서 연구 및 프로젝트 자세히 보기](https://handssu.github.io/)
 
-### 컨테이너 취약점 영향 평가 · MobiSec 2026
+## 주요 경험
 
-**제1저자 · 연구 설계, 실험 환경 구축, 결과 분석, 영어 포스터 발표**
+### 컨테이너 취약점 영향 평가 | MobiSec 2026
 
-Caddy, Traefik, Prometheus의 취약점 6건을 대상으로 애플리케이션 소스 코드 제공 여부에 따라 LLM의 판단이 어떻게 달라지는지 비교했습니다.
+**국제학술대회 제1저자 · 연구 설계 및 실험 주도**
 
-| 제공 자료 | 판단 보류 / 유효 응답 | 판단 보류율 |
-| --- | ---: | ---: |
-| 이미지에서 추출한 자료 | 13 / 28 | 46.4% |
-| 애플리케이션 소스 코드와 문서 | 3 / 30 | 10.0% |
+- Caddy, Traefik, Prometheus의 CVE 6건을 대상으로 LLM 기반 취약점 영향 평가 실험 수행
+- 소스 코드 제공 여부에 따른 총 60회 실험 및 인용 근거 검증 (유효 응답 58회)
+- 유효 응답 기준 판단 보류율 46.4% → 10.0% 확인
+- 국제학술대회 영어 포스터 발표 및 질의응답
 
-총 60회 중 인용 검증을 통과한 58회를 분석했습니다. 소스 코드를 제공하면 판단 보류율이 낮아졌지만, 같은 결론을 반복한 경우에도 근거는 달라졌습니다. 실제 영향이 확인된 사례는 포함되지 않아 탐지 정확도에 대한 결론은 유보했습니다.
+같은 결론을 내린 응답도 판단 근거가 달라질 수 있음을 확인했습니다. 이번 사례에 실제 영향이 확인된 취약점은 포함되지 않았으므로 탐지 정확도에 대한 결론은 제한됩니다.
 
-### 웹 공격 탐지와 오분류 분석 · 한이음 드림업 2026
+### AI 기반 웹 공격 탐지 도구 | 한이음 드림업 2026
 
-**팀장 · SecureBERT 2.0 파인튜닝, 오분류 분석, 협업 관리 · 공모전 장려상**
+**팀장 · 공모전 장려상**
 
-발표용 오탐률 계산에서 한글 요청이 빠진 것을 발견해 팀에 공유했습니다. 로컬 서버에 요청 3,870건을 보내 AI 단독 판정과 서버의 최종 판정을 비교했습니다.
+- Hugging Face SecureBERT 2.0 기본 모델을 웹 공격 분류용으로 파인튜닝
+- 팀의 웹 공격 탐지 시스템을 로컬 서버에서 실행하여 정상 및 공격 요청 3,870건 분석
+- 한글 정상 요청이 기존 오탐률 산출에서 제외된 사실을 발견하고 팀에 공유
+- 오탐률 개선과 일부 공격 유형의 재현율 하락을 함께 검토
+- GitHub·Notion 협업 환경 구성, 진행 상황 점검, 최종 결과물 취합
 
-- 한글 정상 요청 270건의 오탐률은 96.67%에서 28.89%로 낮아졌습니다.
-- 특정 인코딩이 적용된 공격 600건의 재현율도 67.00%에서 62.33%로 낮아졌습니다.
-- 공격을 정상으로 잘못 바꾼 37건 중 28건이 이 집단에 집중돼, 팀에 해당 유형의 판정 기준 검토를 제안했습니다.
+### TLS 1.3 동적 리키잉 연구 | CISC-S’26
 
-### 웹 CTF 문제 개발과 배포 · 2025–2026
+**국내학술대회 제1저자 · 포스터 발표**
 
-세 대회에서 웹 문제 5개를 출제했습니다. 모든 문제를 직접 기획 및 개발했으며 Docker Compose로 실행 환경을 구성하고 드림핵에 파일을 올린 뒤 버그를 수정했습니다.
+- PQC 전환 환경에서 TLS 1.3 KeyUpdate의 사후 손상 안전성(PCS) 한계 분석
+- 세션 유지 시간 및 누적 전송량에 따라 새 하이브리드 핸드셰이크를 유도하는 미들웨어 모델 제안
+- 보안성 향상 가능성과 재연결에 따른 연산·통신 비용의 균형 검토
 
-| 대회 | 출제 문제 | 활용 기술 |
+### 웹 CTF 출제 및 운영 | 2025–2026
+
+**3개 대회 · 웹 문제 5개 출제**
+
+| 대회 | 문제 | 사용 기술 |
 | --- | --- | --- |
-| SEGment CTF | Global Search, Back Office | Flask, Node.js, Docker Compose |
-| KoS CTF · 웹 부문 팀장 | dinorunner, 산중호걸(?) | Express, Flask, Docker Compose |
-| 융보공 CTF | 안놔의 일상 | Flask, SQLite |
+| 2026 SEGment CTF | Global Search, Back Office | Flask, Node.js, Docker Compose |
+| 2025 KoS CTF (웹 부문 팀장) | dinorunner, 산중호걸(?) | Express, Flask, Docker Compose |
+| 2025 융보공 CTF | 안놔의 일상 | Flask, SQLite |
 
-## 📙 제1저자 학술 발표
+KoS와 SEGment의 네 문제는 GPT를 활용해 직접 기획·개발하고, Docker 환경 구성부터 드림핵 업로드 및 버그 수정까지 수행했습니다. 출제 소스는 비공개로 보관합니다.
 
-- **MobiSec 2026** · LLM-Based Container Vulnerability Assessment With and Without Application Source Code: A Case Study
-- **CISC-S’26** · PQC 전환 환경에서 TLS 1.3 동적 리키잉(Rekeying)의 구조적 한계와 개선 방안
+## 학술 발표
 
-## 🛠️ Tech Stack
+| 학술대회 | 논문명 | 역할 |
+| --- | --- | --- |
+| MobiSec 2026 | LLM-Based Container Vulnerability Assessment With and Without Application Source Code: A Case Study | 제1저자 |
+| CISC-S’26 | PQC 전환 환경에서 TLS 1.3 동적 리키잉(Rekeying)의 구조적 한계와 개선 방안 | 제1저자 |
 
-<!-- 필요한 기술만 남기고 추가/삭제하세요. -->
+## 기술 및 도구
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-<!-- ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) -->
-<!-- ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) -->
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-<!-- ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=Android&logoColor=white) -->
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
----
+| 분야 | 활용 기술 |
+| --- | --- |
+| 시스템·가상화 | Linux (Ubuntu), Windows Server, VMware |
+| 컨테이너 | Docker, Docker Compose |
+| 보안 분석 | Burp Suite, Wireshark, Kali Linux |
+| 프로그래밍 및 협업 | Python, C, Git, GitHub, Notion |
+| 학습 중 | AWS, Kubernetes, Bash |
 
-## 📫 Contact
+## 주요 수상
 
-📧 Email: 20240951@sungshin.ac.kr
+- 2026 한이음 드림업 공모전 장려상
+- 2025 CSE-H-CON 우수상
+- 2025 융보공 CTF 저학년부 1등
+- 2024 융보공 CTF 동상
 
-🔗 GitHub: [github.com/handssu](https://github.com/handssu)
+## 연락처
 
-💻 Portfolio: [handssu.github.io](https://handssu.github.io)
-
----
-
-⭐ Thanks for visiting my profile!
-
-<!--
-**handssu/handssu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 이메일 · 20240951@sungshin.ac.kr
+- 포트폴리오 · [handssu.github.io](https://handssu.github.io/)
+- GitHub · [github.com/handssu](https://github.com/handssu)
