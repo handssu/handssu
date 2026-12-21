@@ -9,13 +9,11 @@ NSSEC Lab 학부연구생 (2025.12–현재)
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-README%3A%20handssu-244A76?style=for-the-badge&logo=githubpages&logoColor=white)](https://handssu.github.io/)
 
-[개인 포트폴리오 사이트에서 연구 및 프로젝트 자세히 보기](https://handssu.github.io/)
-
 ## 주요 경험
 
 ### 컨테이너 취약점 영향 평가 | MobiSec 2026
 
-**국제학술대회 제1저자 · 연구 설계 및 실험 주도**
+**국제학술대회 제1저자 · 포스터 발표 **
 
 - Caddy, Traefik, Prometheus의 CVE 6건을 대상으로 LLM 기반 취약점 영향 평가 실험 수행
 - 소스 코드 제공 여부에 따른 총 60회 실험 및 인용 근거 검증 (유효 응답 58회)
