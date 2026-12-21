@@ -47,7 +47,7 @@ Caddy, Traefik, Prometheus의 취약점 6건을 대상으로 애플리케이션 
 | KoS CTF · 웹 부문 팀장 | dinorunner, 산중호걸(?) | Express, Flask, Docker Compose |
 | 융보공 CTF | 안놔의 일상 | Flask, SQLite |
 
-## 제1저자 학술 발표
+## 📙 제1저자 학술 발표
 
 - **MobiSec 2026** · LLM-Based Container Vulnerability Assessment With and Without Application Source Code: A Case Study
 - **CISC-S’26** · PQC 전환 환경에서 TLS 1.3 동적 리키잉(Rekeying)의 구조적 한계와 개선 방안
