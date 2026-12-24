@@ -15,6 +15,7 @@ NSSEC Lab 학부연구생 (2025.12–현재)
 
 **국제학술대회 제1저자 · 포스터 발표**
 
+- 논문 제목: LLM Based Container Vulnerability Assessment With and Without Application Source Code: A Case Study
 - Caddy, Traefik, Prometheus의 CVE 6건을 대상으로 LLM 기반 취약점 영향 평가 실험 수행
 - 소스 코드 제공 여부에 따른 총 60회 실험 및 인용 근거 검증 (유효 응답 58회)
 - 유효 응답 기준 판단 보류율 46.4% → 10.0% 확인
@@ -36,6 +37,7 @@ NSSEC Lab 학부연구생 (2025.12–현재)
 
 **국내학술대회 제1저자 · 포스터 발표**
 
+- 논문 제목: PQC 전환 환경에서 TLS 1.3 동적 리키잉(Rekeying)의 구조적 한계와 개선 방안
 - PQC 전환 환경에서 TLS 1.3 KeyUpdate의 사후 손상 안전성(PCS) 한계 분석
 - 세션 유지 시간 및 누적 전송량에 따라 새 하이브리드 핸드셰이크를 유도하는 미들웨어 모델 제안
 - 보안성 향상 가능성과 재연결에 따른 연산·통신 비용의 균형 검토
